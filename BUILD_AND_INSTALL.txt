@@ -1,0 +1,39 @@
+REDMAX MUSIC FOR ANDROID  (standalone - songs live on the phone, no PC, no internet)
+=====================================================================================
+
+1) BUILD THE APK (once, on your PC)
+   - Install Android Studio (free): https://developer.android.com/studio
+   - File > Open > choose this "RedmaxMusic" folder. Wait for Gradle sync to finish
+     (first time it downloads Gradle and Android SDK 34 - needs internet on the PC).
+   - Build > Build Bundle(s) / APK(s) > Build APK(s)
+   - The file is:  app\build\outputs\apk\debug\app-debug.apk
+     (rename it Redmax.apk if you like)
+
+2) PUT IT ON THE PHONE
+   - Copy the APK to the phone (USB cable, Bluetooth, Google Drive, WhatsApp to yourself...).
+   - Open it on the phone and allow "Install unknown apps" for the app you opened it from.
+   - Or plug the phone in with USB debugging on and press Run in Android Studio.
+
+3) PUT YOUR MUSIC ON THE PHONE
+   - Copy your mp3 / m4a / flac / wav / ogg files into the phone's  Music  folder
+     (USB cable: phone > Internal storage > Music).
+   - Open Redmax and allow "Music and audio" (and notifications). Songs appear automatically;
+     menu (three dots) > Rescan library if they do not.
+
+WHAT IT DOES
+   - Songs, Recent, Most played, Favorites, Artists, Playlists, live search.
+   - Tap a song to play the list; the mini player opens a full Now Playing screen
+     (seek bar, shuffle, repeat all / one, previous / next, favorite heart).
+   - Long-press a song: play next, add to queue, favorite, add to playlist, remove from playlist.
+   - Long-press a playlist: rename / delete. Header shuffle button plays your whole library shuffled.
+   - Sleep timer, "Up next" queue.
+   - Keeps playing with the screen off and after you leave the app; notification + lock-screen
+     controls; Bluetooth / headset buttons; pauses for calls and when headphones are unplugged.
+   - Album art comes from the song files; songs without art get a coloured letter tile.
+   - Favorites, playlists and play counts are stored on the phone.
+
+NOTES
+   - Android 7.0 (API 24) or newer.
+   - The app has no internet permission: nothing leaves your phone.
+   - Your Windows Redmax library (MySQL) is separate. To use the same songs, copy the music
+     files to the phone; playlists/favorites are made again on the phone.
